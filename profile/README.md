@@ -21,6 +21,8 @@ Want to look under the hood? Start with the open tools below. They're free to re
 | [**vefr**](https://github.com/rylee-bee-labs/vefr) | An engine that turns a folder of your own writing into a story game you can walk around in. You bring the story; it brings the world. Archived. |
 | 🌬️ [*Cottage of the Breeze*](https://play.ryleebee.com/cottage-of-the-breeze/) | The first game made on vefr: a cozy town-and-dungeon roguelike whose way down starts in the cottage kitchen. A learning remake of *Castle of the Winds* (1989), with its own name, story, art and words. You can play it in your browser now. The full story isn't finished, and the game's repository is archived. |
 | 🗄️ [*Some Assembly Required*](https://play.ryleebee.com/some-assembly-required/) | A cozy point-and-click tour through one person's working life, in four scenes: the rebuild, the first network, the busy office, and building worlds. Free in your browser. |
+| 🎻 [*Starwind Symphony*](https://play.ryleebee.com/starwind-symphony/) | A cozy tower defense. Seat a small orchestra along a winding star-path and play the wandering glooms safely home, through six stages, Challenges and an Endless mode. Free in your browser. |
+| 🚀 [*Epoch*](https://play.ryleebee.com/epoch/) | A tiny starship of found family that runs in real time. Free in your browser. |
 
 ### 🛠️ Open tools
 
@@ -34,7 +36,7 @@ Want to look under the hood? Start with the open tools below. They're free to re
 ### 🍯 How the hive works
 
 - Every change is a pull request. It merges once its checks pass and an independent review approves it.
-- Agents never merge their own risky changes. A human taps the button.
+- No agent approves its own work. Changes to safety gates, secrets, sign-in, money or deleting things wait for Rylee.
 - The rules are small enough to read, and checks enforce them.
 
 ---
